@@ -6,7 +6,6 @@ vim.g.deprecation_warnings = true
 vim.opt.clipboard = ""
 vim.opt.undodir = os.getenv("HOME") .. "/.nvim/undodir"
 vim.opt.colorcolumn = "80"
-vim.o.background = "dark"
 vim.opt.wrap = true
 vim.opt.linebreak = true
 vim.opt.breakindent = true
