@@ -34,8 +34,6 @@ return {
     opts = {
       servers = {
         cspell = {},
-        -- copilot.lua only works with its own copilot lsp server
-        copilot = { enabled = true },
       },
     },
   },
