@@ -27,6 +27,10 @@ local ensure_installed = {
 
 return {
   {
+    "folke/ts-comments.nvim",
+    version = false,
+  },
+  {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
