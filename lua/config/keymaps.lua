@@ -13,3 +13,13 @@ vim.keymap.set({ "n", "v" }, "<leader>p", '"+p', { desc = "Paste from clipboard"
 
 vim.keymap.set("n", "<leader>by", '<cmd>let @+ = expand("%:p")<CR>', { desc = "Copy full buffer path", noremap = true })
 vim.keymap.set("n", "<leader>xf", vim.diagnostic.open_float, { desc = "Open floating diagnostic message" })
+
+vim.keymap.set("n", "<leader>cL", function()
+  require("config.lsp_switch").toggle()
+end, { desc = "Toggle language servers (persists across restarts)" })
+vim.api.nvim_create_user_command("LspOn", function()
+  require("config.lsp_switch").set(true)
+end, { desc = "Turn language servers on" })
+vim.api.nvim_create_user_command("LspOff", function()
+  require("config.lsp_switch").set(false)
+end, { desc = "Turn language servers off (persists across restarts)" })
