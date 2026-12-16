@@ -1,3 +1,9 @@
+# Moved
+
+This repo is archived. These configs now live in [sifatul-stack](https://github.com/sifatulrabbi/sifatul-stack) (private) under `home/.config/nvim/ (linked whole)`, linked into `$HOME` by `sifatul-stack install`, and moved between Macs with `sifatul-stack save` and `sifatul-stack pull`.
+
+---
+
 # My Neovim configs
 
 > Switched over to Neovim at November 20, 2023.
